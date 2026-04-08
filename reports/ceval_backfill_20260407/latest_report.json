@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "qwen3-coder-next:latest": {
+      "accuracy": 0.5,
+      "avg_tokens_per_second": 25.01852583915099,
+      "avg_ttft_seconds": 5.80571468,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.5,
+          "avg_tokens_per_second": 25.01852583915099,
+          "samples": 2
+        }
+      }
+    },
+    "qwen3.5:27b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 9.557228037523677,
+      "avg_ttft_seconds": 9.910963774999999,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 9.557228037523677,
+          "samples": 1
+        }
+      }
+    },
+    "llava:7b": {
+      "accuracy": 0.0,
+      "avg_tokens_per_second": 43.14669353727682,
+      "avg_ttft_seconds": 8.282396316,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 43.14669353727682,
+          "samples": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "A",
+      "correct": false,
+      "tokens_per_second": 44.32168912439268,
+      "ttft_seconds": 10.567006167,
+      "total_seconds": 10.652596545,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.557228037523677,
+      "ttft_seconds": 9.910963774999999,
+      "total_seconds": 110.145873827,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 43.14669353727682,
+      "ttft_seconds": 8.282396316,
+      "total_seconds": 8.552965396,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 5.7153625539093005,
+      "ttft_seconds": 1.044423193,
+      "total_seconds": 1.552536992,
+      "error": ""
+    }
+  ]
+}

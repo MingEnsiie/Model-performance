@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "qwen3-coder-next:latest": {
+      "accuracy": 0.9,
+      "avg_tokens_per_second": 48.5614479389718,
+      "avg_ttft_seconds": 3.9572098744,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.9,
+          "avg_tokens_per_second": 48.561447938971796,
+          "samples": 10
+        }
+      }
+    },
+    "qwen3.5:27b": {
+      "accuracy": 0.8888888888888888,
+      "avg_tokens_per_second": 8.294594829337898,
+      "avg_ttft_seconds": 1.4093426403333333,
+      "errors": 1,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.8888888888888888,
+          "avg_tokens_per_second": 8.294594829337898,
+          "samples": 9
+        }
+      }
+    },
+    "llava:7b": {
+      "accuracy": 0.2222222222222222,
+      "avg_tokens_per_second": 52.864659209688654,
+      "avg_ttft_seconds": 1.2909789721111111,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.2222222222222222,
+          "avg_tokens_per_second": 52.864659209688654,
+          "samples": 9
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "A",
+      "correct": false,
+      "tokens_per_second": 48.72070630992586,
+      "ttft_seconds": 11.917843489000001,
+      "total_seconds": 11.991387133,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.456924761473099,
+      "ttft_seconds": 9.222119182,
+      "total_seconds": 110.557817422,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 52.31889096507688,
+      "ttft_seconds": 5.245046942,
+      "total_seconds": 5.306179164,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 6.856522682707199,
+      "ttft_seconds": 0.657716925,
+      "total_seconds": 1.08796295,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 9.486729945151763,
+      "ttft_seconds": 0.493366457,
+      "total_seconds": 358.504151796,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": " D. 高危险组以介入治疗为首选 ",
+      "correct": true,
+      "tokens_per_second": 46.386680682247615,
+      "ttft_seconds": 2.533456874,
+      "total_seconds": 2.990531684,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 39.561515198911046,
+      "ttft_seconds": 14.080727257,
+      "total_seconds": 14.567642395,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 9.488615160543649,
+      "ttft_seconds": 0.933848834,
+      "total_seconds": 43.911169073,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": " D ",
+      "correct": false,
+      "tokens_per_second": 50.08070254812117,
+      "ttft_seconds": 0.13056854099999998,
+      "total_seconds": 0.282854668,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 54.9011114318251,
+      "ttft_seconds": 0.413372407,
+      "total_seconds": 0.47686679,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": " C. 支持疗法 ",
+      "correct": false,
+      "tokens_per_second": 46.554815224425084,
+      "ttft_seconds": 3.055676478,
+      "total_seconds": 3.293739255,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 42.61034646962733,
+      "ttft_seconds": 10.911099411,
+      "total_seconds": 11.00357383,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 9.430198378864523,
+      "ttft_seconds": 0.402221955,
+      "total_seconds": 47.371061086,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 56.438008763957384,
+      "ttft_seconds": 0.140919478,
+      "total_seconds": 0.199216062,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 61.47941670665646,
+      "ttft_seconds": 0.34450295599999997,
+      "total_seconds": 0.380891833,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.194402250848364,
+      "ttft_seconds": 0.462127615,
+      "total_seconds": 289.871928756,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 60.468689181726205,
+      "ttft_seconds": 0.140174061,
+      "total_seconds": 0.192500206,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 55.77142660827436,
+      "ttft_seconds": 0.338187079,
+      "total_seconds": 0.378013113,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.202723668120349,
+      "ttft_seconds": 0.384423348,
+      "total_seconds": 250.068970472,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 58.10219521520288,
+      "ttft_seconds": 0.127852502,
+      "total_seconds": 0.182547884,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 58.6621291900819,
+      "ttft_seconds": 0.279535697,
+      "total_seconds": 0.318817439,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 9.18556184942197,
+      "ttft_seconds": 0.389092341,
+      "total_seconds": 84.45787262,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 53.50663490298792,
+      "ttft_seconds": 0.12148762199999999,
+      "total_seconds": 0.18506743,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 55.826931821889865,
+      "ttft_seconds": 0.26144307099999997,
+      "total_seconds": 0.301545974,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.206197449617362,
+      "ttft_seconds": 0.396884031,
+      "total_seconds": 53.141350524,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": " B ",
+      "correct": true,
+      "tokens_per_second": 51.92531540345269,
+      "ttft_seconds": 0.123628251,
+      "total_seconds": 0.186001897,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "Ⅱ型呼吸衰竭不能给予高浓度吸氧的原因主要是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 61.22437296981893,
+      "ttft_seconds": 0.36767045200000004,
+      "total_seconds": 0.405217516,
+      "error": ""
+    }
+  ]
+}

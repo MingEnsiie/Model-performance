@@ -1,0 +1,7 @@
+.claude/
+.pytest_cache/
+.venv/
+.codex
+benchmark/__pycache__/
+tests/__pycache__/
+data_cache/

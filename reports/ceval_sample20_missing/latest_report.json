@@ -1,0 +1,705 @@
+{
+  "summary": {
+    "qwen3-coder-next:latest": {
+      "accuracy": 0.9,
+      "avg_tokens_per_second": 60.12333276518832,
+      "avg_ttft_seconds": 0.31526386414999996,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.9,
+          "avg_tokens_per_second": 60.12333276518832,
+          "samples": 20
+        }
+      }
+    },
+    "qwen3.5:27b": {
+      "accuracy": 0.8,
+      "avg_tokens_per_second": 8.267272836021478,
+      "avg_ttft_seconds": 0.9213976846499999,
+      "errors": 2,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.8,
+          "avg_tokens_per_second": 8.26727283602148,
+          "samples": 20
+        }
+      }
+    },
+    "llava:7b": {
+      "accuracy": 0.4,
+      "avg_tokens_per_second": 65.40726489337823,
+      "avg_ttft_seconds": 0.27326238199999997,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.4,
+          "avg_tokens_per_second": 65.40726489337823,
+          "samples": 20
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "A",
+      "correct": false,
+      "tokens_per_second": 54.464525212309525,
+      "ttft_seconds": 0.38447791200000003,
+      "total_seconds": 16.074957841,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 58.15843468434117,
+      "ttft_seconds": 0.34461298900000004,
+      "total_seconds": 0.387594459,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 56.19966301558063,
+      "ttft_seconds": 0.281420054,
+      "total_seconds": 0.321631715,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 63.392627627584794,
+      "ttft_seconds": 0.3288356,
+      "total_seconds": 0.364389002,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 59.65316279130391,
+      "ttft_seconds": 0.28378388600000004,
+      "total_seconds": 0.32130049,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 65.84035051559084,
+      "ttft_seconds": 0.344129937,
+      "total_seconds": 0.378928715,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 53.41712271980332,
+      "ttft_seconds": 0.29343343099999997,
+      "total_seconds": 0.334466194,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 57.30336386504313,
+      "ttft_seconds": 0.30264311499999996,
+      "total_seconds": 0.341566367,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 63.32245981160935,
+      "ttft_seconds": 0.26993517300000003,
+      "total_seconds": 0.305804115,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "Ⅱ型呼吸衰竭不能给予高浓度吸氧的原因主要是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 58.537921172659736,
+      "ttft_seconds": 0.30587953700000003,
+      "total_seconds": 0.343990791,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "洋地黄中毒合并低钾血症时易发生的心律失常是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 57.688398193937786,
+      "ttft_seconds": 0.301713175,
+      "total_seconds": 0.340206276,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "下列哪项不符合糖尿病酮症酸中毒的实验室检查结果____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 63.35487705368398,
+      "ttft_seconds": 0.339806972,
+      "total_seconds": 0.375013662,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "男性，70岁。慢性阻塞性肺病史20余年，神志不清5小时。体检：发绀，呼吸浅促，心率：120次／分，律齐，两肺闻及干湿啰音。血压75／45mmHg。血pH7．18，$PaCO_2$ 5mmHg，$PaO_2$ 49mmHg。此时哪项治疗措施不适宜____",
+      "prediction": "D",
+      "correct": false,
+      "tokens_per_second": 60.04269275625741,
+      "ttft_seconds": 0.41935206399999997,
+      "total_seconds": 0.456675704,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "女性，29岁，因牙龈渗血伴低热1周入院，实验室检查血常规：白细胞11．3×10^9 ／L、红细胞2．6×10^12 ／L、 血红蛋白68g／L、血小板30×10^9 ／L，骨髓穿刺结果提示急性单核细胞白血病(M5)，以下哪个体征最少见____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 61.648265635472015,
+      "ttft_seconds": 0.391828087,
+      "total_seconds": 0.427902488,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "早期胃癌最多见的类型是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 62.42179914044558,
+      "ttft_seconds": 0.260188064,
+      "total_seconds": 0.296346066,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "最易和肺转移癌相混淆的是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 58.896736322756944,
+      "ttft_seconds": 0.272380648,
+      "total_seconds": 0.30964731,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "治疗糖尿病酮症酸中毒时最应注意的电解质紊乱是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 63.12531343690788,
+      "ttft_seconds": 0.289805454,
+      "total_seconds": 0.325362102,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "硅尘可导致硅沉着病，其中致病力最强的硅尘颗粒直径为____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 60.41356468184344,
+      "ttft_seconds": 0.315977068,
+      "total_seconds": 0.353084159,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "X线片上最易与周同型肺癌相混淆的肺结核病是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 61.112880838285385,
+      "ttft_seconds": 0.30183662499999997,
+      "total_seconds": 0.338969621,
+      "error": ""
+    },
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "风湿性心脏瓣膜病最常受累的瓣膜是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 63.472495828349544,
+      "ttft_seconds": 0.273237492,
+      "total_seconds": 0.308316036,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 8.635101364609254,
+      "ttft_seconds": 0.416134715,
+      "total_seconds": 127.094883934,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 7.19543944366981,
+      "ttft_seconds": 0.51314423,
+      "total_seconds": 433.239383521,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 8.825843092247718,
+      "ttft_seconds": 0.42692849099999997,
+      "total_seconds": 46.136551223,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 8.639824640638869,
+      "ttft_seconds": 0.49659723,
+      "total_seconds": 217.563267185,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 6.4215733609705685,
+      "ttft_seconds": 0.44033305899999997,
+      "total_seconds": 69.231367126,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.413510279344166,
+      "ttft_seconds": 0.46617406699999997,
+      "total_seconds": 282.76818877,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.093616042200788,
+      "ttft_seconds": 0.44631743700000004,
+      "total_seconds": 276.452236365,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 9.041495902492063,
+      "ttft_seconds": 0.386101044,
+      "total_seconds": 428.946528104,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 8.847734588027766,
+      "ttft_seconds": 10.485320612,
+      "total_seconds": 65.338237818,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "Ⅱ型呼吸衰竭不能给予高浓度吸氧的原因主要是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 8.79459979013691,
+      "ttft_seconds": 0.479525218,
+      "total_seconds": 171.59192456,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "洋地黄中毒合并低钾血症时易发生的心律失常是____",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "下列哪项不符合糖尿病酮症酸中毒的实验室检查结果____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 10.003571054546445,
+      "ttft_seconds": 0.500353821,
+      "total_seconds": 294.453898866,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "男性，70岁。慢性阻塞性肺病史20余年，神志不清5小时。体检：发绀，呼吸浅促，心率：120次／分，律齐，两肺闻及干湿啰音。血压75／45mmHg。血pH7．18，$PaCO_2$ 5mmHg，$PaO_2$ 49mmHg。此时哪项治疗措施不适宜____",
+      "prediction": "D",
+      "correct": false,
+      "tokens_per_second": 10.014810335928608,
+      "ttft_seconds": 0.571822103,
+      "total_seconds": 410.680226628,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "女性，29岁，因牙龈渗血伴低热1周入院，实验室检查血常规：白细胞11．3×10^9 ／L、红细胞2．6×10^12 ／L、 血红蛋白68g／L、血小板30×10^9 ／L，骨髓穿刺结果提示急性单核细胞白血病(M5)，以下哪个体征最少见____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 10.05802042975717,
+      "ttft_seconds": 0.5752585290000001,
+      "total_seconds": 154.260893324,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "早期胃癌最多见的类型是____",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "最易和肺转移癌相混淆的是____",
+      "prediction": "B",
+      "correct": false,
+      "tokens_per_second": 10.050599843874874,
+      "ttft_seconds": 0.560576067,
+      "total_seconds": 138.574358068,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "治疗糖尿病酮症酸中毒时最应注意的电解质紊乱是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 10.079210191569933,
+      "ttft_seconds": 0.385449047,
+      "total_seconds": 52.616254095,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "硅尘可导致硅沉着病，其中致病力最强的硅尘颗粒直径为____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 10.053690378916363,
+      "ttft_seconds": 0.45155278600000004,
+      "total_seconds": 181.022543761,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "X线片上最易与周同型肺癌相混淆的肺结核病是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 10.075803790303716,
+      "ttft_seconds": 0.41636844100000003,
+      "total_seconds": 90.123878052,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "风湿性心脏瓣膜病最常受累的瓣膜是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 10.101012191194537,
+      "ttft_seconds": 0.409996796,
+      "total_seconds": 32.438875455,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 69.11407755387401,
+      "ttft_seconds": 4.201313632,
+      "total_seconds": 4.248271084,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": " D. 高危险组以介入治疗为首选 ",
+      "correct": true,
+      "tokens_per_second": 50.62337625520661,
+      "ttft_seconds": 0.079189364,
+      "total_seconds": 0.496196752,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": " D ",
+      "correct": false,
+      "tokens_per_second": 74.12873715395317,
+      "ttft_seconds": 0.060777610999999995,
+      "total_seconds": 0.102861475,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": " C. 支持疗法 ",
+      "correct": false,
+      "tokens_per_second": 53.10799578534945,
+      "ttft_seconds": 0.080576552,
+      "total_seconds": 0.289634065,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 71.76903862143159,
+      "ttft_seconds": 0.064668373,
+      "total_seconds": 0.108679901,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 73.36554406786998,
+      "ttft_seconds": 0.071442679,
+      "total_seconds": 0.113981906,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 70.79429666987168,
+      "ttft_seconds": 0.061297658,
+      "total_seconds": 0.105248295,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 67.71933055288297,
+      "ttft_seconds": 0.058082565,
+      "total_seconds": 0.103860259,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": " B ",
+      "correct": true,
+      "tokens_per_second": 64.53032848002167,
+      "ttft_seconds": 0.058867415,
+      "total_seconds": 0.107678042,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "Ⅱ型呼吸衰竭不能给予高浓度吸氧的原因主要是____",
+      "prediction": " C ",
+      "correct": true,
+      "tokens_per_second": 63.920258880457546,
+      "ttft_seconds": 0.057198856000000006,
+      "total_seconds": 0.105972175,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "洋地黄中毒合并低钾血症时易发生的心律失常是____",
+      "prediction": " A ",
+      "correct": true,
+      "tokens_per_second": 67.61147848183563,
+      "ttft_seconds": 0.063275937,
+      "total_seconds": 0.10923549,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "下列哪项不符合糖尿病酮症酸中毒的实验室检查结果____",
+      "prediction": " B. 血酮体＞4.8mmol／L ",
+      "correct": false,
+      "tokens_per_second": 51.141841453266466,
+      "ttft_seconds": 0.081683949,
+      "total_seconds": 0.513567177,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "男性，70岁。慢性阻塞性肺病史20余年，神志不清5小时。体检：发绀，呼吸浅促，心率：120次／分，律齐，两肺闻及干湿啰音。血压75／45mmHg。血pH7．18，$PaCO_2$ 5mmHg，$PaO_2$ 49mmHg。此时哪项治疗措施不适宜____",
+      "prediction": " A ",
+      "correct": true,
+      "tokens_per_second": 74.01425593517851,
+      "ttft_seconds": 0.090336233,
+      "total_seconds": 0.132351841,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "女性，29岁，因牙龈渗血伴低热1周入院，实验室检查血常规：白细胞11．3×10^9 ／L、红细胞2．6×10^12 ／L、 血红蛋白68g／L、血小板30×10^9 ／L，骨髓穿刺结果提示急性单核细胞白血病(M5)，以下哪个体征最少见____",
+      "prediction": " D. 巩膜黄染 ",
+      "correct": true,
+      "tokens_per_second": 52.5639997325382,
+      "ttft_seconds": 0.08230388,
+      "total_seconds": 0.33159218,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "早期胃癌最多见的类型是____",
+      "prediction": " B ",
+      "correct": false,
+      "tokens_per_second": 65.62874945249216,
+      "ttft_seconds": 0.057765028,
+      "total_seconds": 0.10500196,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "最易和肺转移癌相混淆的是____",
+      "prediction": " C ",
+      "correct": true,
+      "tokens_per_second": 67.486999641824,
+      "ttft_seconds": 0.049850233,
+      "total_seconds": 0.095967622,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "治疗糖尿病酮症酸中毒时最应注意的电解质紊乱是____",
+      "prediction": " B ",
+      "correct": true,
+      "tokens_per_second": 64.64111436454628,
+      "ttft_seconds": 0.053742578,
+      "total_seconds": 0.101935251,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "硅尘可导致硅沉着病，其中致病力最强的硅尘颗粒直径为____",
+      "prediction": " A ",
+      "correct": false,
+      "tokens_per_second": 61.51640900997214,
+      "ttft_seconds": 0.06350088100000001,
+      "total_seconds": 0.114257098,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "X线片上最易与周同型肺癌相混淆的肺结核病是____",
+      "prediction": " C ",
+      "correct": false,
+      "tokens_per_second": 70.0722136204687,
+      "ttft_seconds": 0.062902478,
+      "total_seconds": 0.107451992,
+      "error": ""
+    },
+    {
+      "model": "llava:7b",
+      "benchmark": "ceval",
+      "prompt": "风湿性心脏瓣膜病最常受累的瓣膜是____",
+      "prediction": " B ",
+      "correct": false,
+      "tokens_per_second": 74.3952521545237,
+      "ttft_seconds": 0.066471738,
+      "total_seconds": 0.10872343,
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "summary": {
+    "nemotron-cascade-2:30b": {
+      "accuracy": 0.5,
+      "avg_tokens_per_second": 66.31493826595198,
+      "avg_ttft_seconds": 6.19671109,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 63.2979143634169,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 69.33196216848705,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:122b-a10b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 19.970906946198536,
+      "avg_ttft_seconds": 27.2364341945,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 18.277218199312113,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 21.66459569308496,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:35b-a3b-bf16": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 27.146117703434836,
+      "avg_ttft_seconds": 22.959069805,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 25.931264254607147,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 28.360971152262525,
+          "samples": 1
+        }
+      }
+    },
+    "nemotron-3-super:120b-a12b-q4_K_M": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 18.19211488179625,
+      "avg_ttft_seconds": 17.553959093,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 17.3934049942765,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 18.990824769315996,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:0.8b-bf16": {
+      "accuracy": 0.0,
+      "avg_tokens_per_second": 0.0,
+      "avg_ttft_seconds": 0.0,
+      "errors": 2,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 0.0,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 0.0,
+          "samples": 1
+        }
+      }
+    },
+    "nemotron-3-nano:latest": {
+      "accuracy": 0.5,
+      "avg_tokens_per_second": 34.59579549843797,
+      "avg_ttft_seconds": 3.012073593,
+      "errors": 1,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 69.19159099687595,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 0.0,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:35b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 55.241109265689886,
+      "avg_ttft_seconds": 9.114875055999999,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 55.85874136487506,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 54.62347716650472,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:9b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 33.53092807610843,
+      "avg_ttft_seconds": 7.584133187,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 33.34471246193587,
+          "samples": 1
+        },
+        "cmmlu": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 33.71714369028099,
+          "samples": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "nemotron-cascade-2:30b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "We need to answer a multiple choice question about \"附睾精液囊肿____\". Likely Chinese medical terminology: \"附睾精液囊肿\" (epididymal spermatocele?). The options describe types of cysts. Need to pick correct description.\n\nWe need to know definition: \"附睾精液囊肿\" is a spermatocele: a cystic lesion of the epididymis, filled with sperm or sperm-containing fluid. It arises from dilation of the epididymal tubules (the \"附睾小管\") and is a cystic swelling. It is usually well-defined, smooth, transilluminant, and contains sperm. So which option matches? Let's examine:\n\nA. 精子自附睾管溢出至周围组织形成的囊肿 - \"Sperm leaking from epididymal tubule into surrounding tissue forming a cyst\". That sounds like a spermatocoele? Actually spermatocele is due to obstruction of epididymal ducts leading to dilation, not leakage. Option A says sperm leaks out to surrounding tissue, forming cyst. Might be describing \"附睾精液囊肿\" as a cyst formed by sperm leaking out of epididymal tubule into surrounding tissue. Not sure.\n\nB. 睾丸网或输出小管扩张形成囊肿，囊肿液中可见精子或精子碎片 - \"Cyst formed by dilation of testicular network or efferent ducts, cyst fluid contains sperm or sperm fragments\". This seems more accurate: the cyst arises from dilation of epididymal tubules (the \"附睾小管\") which are part of the \"testicular network\"? The phrase \"睾丸网\" maybe \"testicular tunica albuginea\"? Actually \"睾丸网\" could be \"testicular tunica albuginea\"? Not sure. But B mentions fluid contains sperm or sperm fragments, which matches spermatocele.\n\nC. 囊肿为质硬的圆形包块 - \"Cyst is a hard, spherical mass\". Not typical; spermatocele is usually soft, fluctuant.\n\nD. 囊肿与周围组织界限不清 - \"Cyst has unclear boundaries with surrounding tissue\". Usually spermatocele is well-defined.\n\nThus likely answer B. Option B describes cystic dilation of epididymal tubules (or testicular network) with sperm in fluid. So answer: B.\n\nThus reply with only the correct option letter: B.\n</think>\nB",
+      "correct": true,
+      "tokens_per_second": 63.2979143634169,
+      "ttft_seconds": 6.220070539,
+      "total_seconds": 15.431865342,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:122b-a10b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 18.277218199312113,
+      "ttft_seconds": 24.593049716000003,
+      "total_seconds": 56.862553082,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:35b-a3b-bf16",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 25.931264254607147,
+      "ttft_seconds": 25.729587759999998,
+      "total_seconds": 183.629963211,
+      "error": ""
+    },
+    {
+      "model": "nemotron-3-super:120b-a12b-q4_K_M",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "We need to answer with only the correct option letter. The question: \"附睾精液囊肿____\" (Epididymal spermatocele). Options:\n\nA. 精子自附睾管溢出至周围组织形成的囊肿 (Cyst formed by sperm leaking from epididymal tubule into surrounding tissue)\nB. 睾丸网或输出小管扩张形成囊肿，囊肿液中可见精子或精子碎片 (Cyst formed by dilation of rete testis or efferent ductules, cyst fluid contains sperm or sperm fragments)\nC. 囊肿为质硬的圆形包块 (Cyst is a hard round mass)\nD. 囊肿与周围组织界限不清 (Cyst has indistinct borders with surrounding tissue)\n\nWe need to pick the correct description of epididymal spermatocele.\n\nEpididymal spermatocele (also called epididymal cyst) is a cystic dilation of the epididymal tubule, filled with sperm and fluid. It is usually a smooth, well-circumscribed, fluctuant mass located at the head of epididymis. It is not hard; it's soft, fluctuant. So option C (hard round mass) is wrong. Option D (indistinct borders) is wrong; it's well-defined. Option A: \"精子自附睾管溢出至周围组织形成的囊肿\" suggests sperm leaking from epididymal tubule into surrounding tissue forming cyst. That is not accurate; it's dilation of epididymal tubule itself, not leakage into surrounding tissue. Option B: \"睾丸网或输出小管扩张形成囊肿，囊肿液中可见精子或精子碎片\" describes cyst formed by dilation of rete testis or efferent ductules, fluid contains sperm or sperm fragments. That describes a spermatocele of the rete testis? Actually epididymal spermatocele arises from epididymal tubule, not rete testis or efferent ductules. However, there is also a \"rete testis cyst\" which can contain sperm. But the question is specifically \"附睾精液囊肿\" which translates to epididymal spermatocele. So the correct answer is likely B? Let's think.\n\nEpididymal spermatocele: cystic dilation of the epididymal tubule, containing milky fluid with spermatozoa. So the description: cyst formed by dilation of epididymal tubule (not rete testis or efferent ductules). Option B mentions rete testis or efferent ductules. That's not epididymal. Option A mentions sperm leaking from epididymal tubule into surrounding tissue forming cyst. That is not correct; it's dilation of tubule itself, not leakage.\n\nThus none of the options exactly match? Let's examine each.\n\nOption A: \"精子自附睾管溢出至周围组织形成的囊肿\" - \"Cyst formed by sperm leaking from epididymal tubule into surrounding tissue\". This is not correct; spermatocele is due to obstruction causing dilation of epididymal tubule, not leakage.\n\nOption B: \"睾丸网或输出小管扩张形成囊肿，囊肿液中可见精子或精子碎片\" - \"Cyst formed by dilation of rete testis or efferent ductules, cyst fluid contains sperm or sperm fragments\". This describes a spermatocele of the rete testis (also called rete testis cyst) which can contain sperm. But the term \"附睾精液囊肿\" specifically refers to epididymal spermatocele. However, some sources may use \"精液囊肿\" (spermatocele) generally for any cystic dilation of the male reproductive tract containing sperm, which can occur in epididymis, rete testis, or efferent ductules. The question may be from a Chinese pathology exam. Let's recall typical textbook description: Epididymal spermatocele (附睾精液囊肿) is a cystic dilation of the epididymal tubule, filled with clear fluid containing spermatozoa. It is usually a well-circumscribed, soft, fluctuant mass located at the head of epididymis. So which option best matches? Option A mentions sperm leaking from epididymal tubule into surrounding tissue forming cyst - not correct. Option B mentions dilation of rete testis or efferent ductules - not epididymal. Option C says hard round mass - wrong. Option D says indistinct borders - wrong.\n\nThus none seem correct. However, maybe the exam expects B as correct because they consider spermatocele can arise from rete testis or efferent ductules, and the fluid contains sperm. But the term \"附睾精液囊肿\" maybe mis-translated? Let's search memory: In Chinese pathology, \"附睾精液囊肿\" is epididymal spermatocele. The description: 囊肿为附睾管扩张所致，囊腔内含有精子和液体。 So it's dilation of epididymal tubule. Option A says sperm leaking from epididymal tubule into surrounding tissue forming cyst - that is not dilation but extravasation. Option B mentions rete testis or efferent ductules - not epididymal. So maybe the correct answer is A? Let's think: Could spermatocele be formed by sperm leaking from epididymal tubule into surrounding tissue, causing a granulomatous reaction and cyst? Actually, epididymal cyst (spermatocele) is thought to arise from obstruction of the epididymal tubule leading to dilation proximal to the obstruction. The fluid accumulates within the tubule, not leaking out. So leakage is not the mechanism.\n\nThus A is wrong.\n\nOption B: dilation of rete testis or efferent ductules - those are not epididymal. However, there is also a condition called \"rete testis cyst\" which can contain sperm. But the question explicitly says epididymal spermatocele. So B is wrong.\n\nOption C: hard round mass - spermatocele is soft, fluctuant. So wrong.\n\nOption D: indistinct borders - spermatocele is well-circumscribed. So wrong.\n\nThus maybe the question is a trick: none of the above? But they ask to reply with only the correct option letter. Possibly the correct answer is B because it's the only one that mentions presence of sperm in fluid, which is a key feature of spermatocele. Even though the origin is mis-specified, maybe they think spermatocele can arise from rete testis or efferent ductules as well. Let's verify typical Chinese textbook: \"精液囊肿 (spermatocele) 是指男性生殖道（附睾、睾丸网或输出小管）因管腔阻塞导致的囊性扩张，囊腔内含有精子和液体。\" So spermatocele can occur in epididymis, rete testis, or efferent ductules. So the term \"附睾精液囊肿\" might be a specific type located in epididymis, but the general description of spermatocele includes dilation of epididymal tubule, rete testis, or efferent ductules. Option B mentions dilation of rete testis or efferent ductules, fluid contains sperm or sperm fragments. That matches the general definition of spermatocele (though not specifically epididymal). However, the question says \"附睾精液囊肿____\". If they want the description of epididymal spermatocele, they'd expect something like \"囊肿为附睾管扩张所致，囊腔内含精子\". None of the options exactly state that. Option A mentions epididymal tubule but says sperm leaking into surrounding tissue forming cyst - not correct. Option B mentions rete testis or efferent ductules - not epididymal. So maybe the exam expects A? Let's examine A more: \"精子自附睾管溢出至周围组织形成的囊肿\". Could that be a description of epididymal spermatocele? Some might think that spermatocele forms due to rupture of epididymal tubule leading to sperm extravasation and granulomatous reaction, forming a cyst. But I think that's more like a sperm granuloma, which occurs after vasectomy where sperm leak into surrounding tissue causing inflammatory granuloma. Spermatocele is not a granuloma; it's a retention cyst.\n\nThus A describes sperm granuloma, not spermatocele.\n\nThus the best answer is B, as it's the only one that mentions presence of sperm in fluid, which is hallmark of spermatocele. Even though the origin is off, maybe they consider spermatocele can arise from rete testis or efferent ductules as well, and the question's term \"附睾精液囊肿\" might be a misnomer or they want the general spermatocele description.\n\nLet's search memory: In Chinese pathology multiple choice questions, I recall a question: \"附睾精液囊肿的特点是\" and answer: \"囊肿液中可见精子或精子碎片\". So they focus on the fluid containing sperm. So option B includes that. Option B also mentions dilation of rete testis or efferent ductules, which is not epididymal but still a spermatocele. However, maybe they think epididymal spermatocele arises from dilation of epididymal tubule, but they mistakenly wrote rete testis or efferent ductules. But given the options, B is the only one that mentions sperm in fluid, which is key.\n\nThus answer: B.\n\nLet's double-check: Option C: hard round mass - no. Option D: indistinct borders - no. Option A: sperm leaking into surrounding tissue - that's sperm granuloma. So B is correct.\n\nThus output: B.\n\n</think>\n\nB",
+      "correct": true,
+      "tokens_per_second": 17.3934049942765,
+      "ttft_seconds": 17.779890966,
+      "total_seconds": 146.653575498,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:0.8b-bf16",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "nemotron-3-nano:latest",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "We need to answer a multiple-choice question about \"附睾精液囊肿\". The options are in Chinese. The question likely asks: \"附睾精液囊肿____\". They provide four options describing characteristics. We need to select the correct option letter.\n\nWe need to know what \"附睾精液囊肿\" refers to. In male reproductive anatomy, the epididymis (附睾) can have cysts that contain sperm. \"附睾精液囊肿\" likely refers to a cyst in the epididymis that contains sperm or sperm fragments. Option B: \"睾丸网或输出小管扩张形成囊肿，囊肿液中可见精子或精子碎片\". That sounds correct: epididymal cyst formed by dilation of testicular tubules or efferent ducts, fluid contains sperm or sperm fragments. Option A: \"精子自附睾管溢出至周围组织形成的囊肿\" - that seems less precise. Option C: \"囊肿为质硬的圆形包块\" - not typical. Option D: \"囊肿与周围组织界限不清\" - maybe but not specific.\n\nThus answer likely B.\n\nThus reply with only the correct option letter: B.\n</think>\nB",
+      "correct": true,
+      "tokens_per_second": 69.19159099687595,
+      "ttft_seconds": 6.024147186,
+      "total_seconds": 10.671627941,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:35b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 55.85874136487506,
+      "ttft_seconds": 9.197009471,
+      "total_seconds": 70.629050967,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:9b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 33.34471246193587,
+      "ttft_seconds": 7.780643797000001,
+      "total_seconds": 35.774510999,
+      "error": ""
+    },
+    {
+      "model": "nemotron-cascade-2:30b",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "We need to parse the question. It's Chinese: \"在三淢因模型中给出 μ_x^{(j)}=0.2 j， j=1，2，3， 则 q_x^{(2)}=() 。 A. 0.23 B. 0.33 C. 0.03 D. 0.13 Reply with only the correct option letter.\"\n\nWe need to compute q_x^{(2)} given mu_x^{(j)} = 0.2 j, for j=1,2,3. Likely q_x^{(j)} is something like probability? Might be some formula. The context: \"三淢因模型\" maybe \"三元因子模型\"? Could be \"三淢因模型\" maybe a typo for \"三元因子模型\"? Or \"三淢因模型\" maybe \"三元因子模型\"? Not sure. Could be a model in reliability or risk? The notation μ_x^{(j)} = 0.2 j, j=1,2,3. So μ_x^{(1)} = 0.2*1 = 0.2, μ_x^{(2)} = 0.2*2 = 0.4, μ_x^{(3)} = 0.2*3 = 0.6.\n\nThen q_x^{(2)} maybe is something like the probability that component x fails at stage 2? Could be q_x^{(j)} = 1 - exp(-μ_x^{(j)})? Or maybe q_x^{(j)} = μ_x^{(j)} / (1+μ_x^{(j)})? Or maybe q_x^{(j)} = μ_x^{(j)} / (sum of μ's)? Not sure.\n\nWe need to infer from answer options: 0.23, 0.33, 0.03, 0.13. Which one could be derived from μ_x^{(2)} = 0.4? Possibly q_x^{(2)} = μ_x^{(2)} / (μ_x^{(1)} + μ_x^{(2)} + μ_x^{(3)})? Sum = 0.2+0.4+0.6 = 1.2. Then q_x^{(2)} = 0.4/1.2 = 0.333... which matches option B 0.33. That seems plausible.\n\nAlternatively, maybe q_x^{(j)} = μ_x^{(j)} / (1 + μ_x^{(j)})? For μ=0.4, q = 0.4/1.4 = 0.2857, not in options. Or q = μ/(1+μ+...), not.\n\nGiven typical notation: In a multi-factor model, q_x^{(j)} might be the proportion of variance contributed by factor j? Or maybe q_x^{(j)} = μ_x^{(j)} / Σ μ_x^{(k)}. That yields 0.33.\n\nThus answer likely B.\n\nCheck other options: 0.23 could be 0.2/ (something) maybe 0.2/0.86? Not.\n\n0.13 could be 0.2*? Not.\n\n0.03 is too small.\n\nThus answer B.\n\nThus output \"B\".\n</think>\nB",
+      "correct": false,
+      "tokens_per_second": 69.33196216848705,
+      "ttft_seconds": 6.173351641,
+      "total_seconds": 16.91623793,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:122b-a10b",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 21.66459569308496,
+      "ttft_seconds": 29.879818673,
+      "total_seconds": 291.821814683,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:35b-a3b-bf16",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 28.360971152262525,
+      "ttft_seconds": 20.18855185,
+      "total_seconds": 121.452215501,
+      "error": ""
+    },
+    {
+      "model": "nemotron-3-super:120b-a12b-q4_K_M",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "We need to parse the question: \"在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。\" This is Chinese: \"In the three-factor model, given $\\mu_x^{(j)} = 0.2 j, j=1,2,3$, then $q_x^{(2)} = ()$.\" Options: A. 0.23, B. 0.33, C. 0.03, D. 0.13.\n\nWe need to compute $q_x^{(2)}$ given $\\mu_x^{(j)} = 0.2 j$ for j=1,2,3. The three-factor model likely refers to a model for mortality or something like the Lee-Carter? Or maybe it's a model for force of mortality with three factors: $\\mu_x^{(j)}$? Actually, the notation $\\mu_x^{(j)}$ might denote the force of mortality for cause j? Or maybe it's the hazard rate for cause j? And $q_x^{(2)}$ is the probability of death from cause 2? Or maybe it's the probability of decrement due to cause 2? In a multiple decrement model, we have cause-specific forces of mortality $\\mu_x^{(j)}$, and the total force of mortality $\\mu_x = \\sum_j \\mu_x^{(j)}$. Then the probability of decrement due to cause j over age interval [x, x+1) is $q_x^{(j)} = \\int_0^1 \\mu_{x+t}^{(j)} \\exp(-\\int_0^t \\mu_{x+s} ds) dt$. If forces are constant over the year (i.e., $\\mu_{x+t}^{(j)} = \\mu_x^{(j)}$ constant), then $q_x^{(j)} = \\frac{\\mu_x^{(j)}}{\\mu_x} (1 - e^{-\\mu_x})$. Actually, if total force is constant over the year, then survival probability over the year is $p_x = e^{-\\mu_x}$, and probability of death from cause j is $q_x^{(j)} = \\frac{\\mu_x^{(j)}}{\\mu_x} (1 - e^{-\\mu_x})$. This is standard for competing risks with constant hazards.\n\nThus given $\\mu_x^{(j)} = 0.2 j$, we have $\\mu_x^{(1)} = 0.2, \\mu_x^{(2)} = 0.4, \\mu_x^{(3)} = 0.6$. Then total $\\mu_x = 0.2+0.4+0.6 = 1.2. Then $q_x^{(2)} = \\frac{\\mu_x^{(2)}}{\\mu_x} (1 - e^{-\\mu_x}) = (0.4/1.2)*(1 - e^{-1.2}) = (1/3)*(1 - e^{-1.2})$. Compute e^{-1.2} approx: e^{-1} = 0.3679, e^{-0.2}=0.8187, product = 0.3010? Actually e^{-1.2}=exp(-1.2)=0.3010 (approx). Let's compute more precisely: e^{-1.2} = 0.3010 (since e^{-1.2}=0.3010). Then 1 - e^{-1.2} = 0.6990. Multiply by 1/3 = 0.2330. So approx 0.233. Option A is 0.23. So answer likely A.\n\nThus answer: A.\n\nThus output: \"A\".\n\n</think>\n\nA",
+      "correct": true,
+      "tokens_per_second": 18.990824769315996,
+      "ttft_seconds": 17.32802722,
+      "total_seconds": 60.462638794,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:0.8b-bf16",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "nemotron-3-nano:latest",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "",
+      "correct": false,
+      "tokens_per_second": 0.0,
+      "ttft_seconds": 0.0,
+      "total_seconds": 0.0,
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600)"
+    },
+    {
+      "model": "qwen3.5:35b",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 54.62347716650472,
+      "ttft_seconds": 9.032740641,
+      "total_seconds": 62.519740364,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:9b",
+      "benchmark": "cmmlu",
+      "prompt": "在三淢因模型中给出 $\\mu_x^{(j)}=0.2 j， j=1，2，3$， 则 $q_x^{(2)}=()$ 。",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 33.71714369028099,
+      "ttft_seconds": 7.387622576999999,
+      "total_seconds": 157.780977814,
+      "error": ""
+    }
+  ]
+}

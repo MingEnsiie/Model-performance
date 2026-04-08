@@ -1,0 +1,151 @@
+{
+  "summary": {
+    "qwen3.5:27b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 8.893563670864152,
+      "avg_ttft_seconds": 1.254065206,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 8.893563670864152,
+          "samples": 12
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.009106919823264,
+      "ttft_seconds": 9.963873005,
+      "total_seconds": 116.244484375,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "有关非ST段抬高心肌梗死的治疗方案，以下哪项正确____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 8.957304731427705,
+      "ttft_seconds": 0.486761117,
+      "total_seconds": 379.912176892,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "慢性胃溃疡最常见的并发症是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 9.090028858026912,
+      "ttft_seconds": 0.42776197299999996,
+      "total_seconds": 44.790144512,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "男性，65岁。昏迷10小时。血气分析：$pH$ 7．26，$PaCO_2$82mmHg，$PaO_2$ 45mmHg。下列哪项处理不适宜____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 9.03967785070367,
+      "ttft_seconds": 0.455908511,
+      "total_seconds": 233.930575109,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "与肝癌发病无关的因素是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 9.36637830978394,
+      "ttft_seconds": 0.37108114999999997,
+      "total_seconds": 47.657826657,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "某患者，5月前曾进行链激酶治疗心肌梗死，现出现大面积肺血栓栓塞症，应该如何治疗____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 8.981662016372432,
+      "ttft_seconds": 0.461799084,
+      "total_seconds": 518.394883456,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "不符合病毒性肺炎描述的是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.063291181021766,
+      "ttft_seconds": 0.533383694,
+      "total_seconds": 203.142887778,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "基底细胞癌最常见的好发部位是____",
+      "prediction": "D",
+      "correct": true,
+      "tokens_per_second": 8.889034927828156,
+      "ttft_seconds": 0.495610278,
+      "total_seconds": 70.152439648,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "急性呼吸衰竭最早出现的症状是____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 8.961905850623884,
+      "ttft_seconds": 0.447650622,
+      "total_seconds": 54.66000661,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "Ⅱ型呼吸衰竭不能给予高浓度吸氧的原因主要是____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 8.952349646368214,
+      "ttft_seconds": 0.46180195300000004,
+      "total_seconds": 157.882034758,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "洋地黄中毒合并低钾血症时易发生的心律失常是____",
+      "prediction": "A",
+      "correct": true,
+      "tokens_per_second": 8.439559918469461,
+      "ttft_seconds": 0.479311946,
+      "total_seconds": 579.728262303,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "下列哪项不符合糖尿病酮症酸中毒的实验室检查结果____",
+      "prediction": "C",
+      "correct": true,
+      "tokens_per_second": 7.972463839920421,
+      "ttft_seconds": 0.463839139,
+      "total_seconds": 225.024263896,
+      "error": ""
+    }
+  ]
+}

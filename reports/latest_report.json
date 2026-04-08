@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "qwen3-coder-next:latest": {
+      "accuracy": 0.0,
+      "avg_tokens_per_second": 47.95835296628408,
+      "avg_ttft_seconds": 58.202041371,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 0.0,
+          "avg_tokens_per_second": 47.95835296628408,
+          "samples": 1
+        }
+      }
+    },
+    "qwen3.5:27b": {
+      "accuracy": 1.0,
+      "avg_tokens_per_second": 9.699011645968884,
+      "avg_ttft_seconds": 15.208185225,
+      "errors": 0,
+      "benchmarks": {
+        "ceval": {
+          "accuracy": 1.0,
+          "avg_tokens_per_second": 9.699011645968884,
+          "samples": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen3-coder-next:latest",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "A",
+      "correct": false,
+      "tokens_per_second": 47.95835296628408,
+      "ttft_seconds": 58.202041371,
+      "total_seconds": 72.366815338,
+      "error": ""
+    },
+    {
+      "model": "qwen3.5:27b",
+      "benchmark": "ceval",
+      "prompt": "附睾精液囊肿____",
+      "prediction": "B",
+      "correct": true,
+      "tokens_per_second": 9.699011645968884,
+      "ttft_seconds": 15.208185225,
+      "total_seconds": 325.055909272,
+      "error": ""
+    }
+  ]
+}

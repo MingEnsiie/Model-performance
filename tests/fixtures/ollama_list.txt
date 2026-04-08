@@ -1,0 +1,12 @@
+NAME                                 ID              SIZE      MODIFIED
+gemma4:31b                           6316f0629137    19 GB     13 hours ago
+gemma4:e4b                           c6eb396dbd59    9.6 GB    13 hours ago
+gemma4:e2b                           7fbdbf8f5e45    7.2 GB    14 hours ago
+qwen3-coder-next:latest              ca06e9e4087c    51 GB     7 days ago
+qwen3.5:27b                          7653528ba5cb    17 GB     7 days ago
+nemotron-cascade-2:30b               e0705e3fe8f7    24 GB     12 days ago
+qwen3.5:122b-a10b                    8b9d11d807c5    81 GB     3 weeks ago
+qwen3.5:35b-a3b-bf16                 85eaedff99c3    71 GB     3 weeks ago
+nemotron-3-super:120b-a12b-q4_K_M    95acc78b3ffd    86 GB     3 weeks ago
+qwen3.5:35b                          3460ffeede54    23 GB     3 weeks ago
+qwen3.5:9b                           6488c96fa5fa    6.6 GB    3 weeks ago
